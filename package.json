@@ -1,0 +1,16 @@
+{
+  "name": "ticket-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Click Đổi vé Fan Meeting qua Chrome CDP",
+  "scripts": {
+    "chrome": "node open-chrome.mjs",
+    "click": "node click.mjs",
+    "click:dry": "node click.mjs --dry"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "playwright": "^1.62.0"
+  }
+}
